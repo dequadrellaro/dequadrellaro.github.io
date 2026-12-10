@@ -30,6 +30,4 @@ Inscí, nel fàss de pùlver, cusí sia!  <br>
 
 ---
 
----
-
 
