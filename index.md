@@ -10,11 +10,22 @@ intro: |
   
   Email: write first davide[dot]quadrellaro and then put [at]posteo[dot]it.
 
-  <div align="center" style="margin-top: 1.5em; margin-bottom: 2.5em;">
-    <a href="https://keepitfree.ai/">
-      <img src="assets/images/resist.jpg" alt="picture" width="30%">
-    </a>
-  </div>
+<div align="center"> 
+Urmai, al mund, dumâ prufessiunista, <br> 
+la maschera che nàss dal mör de l’òm, <br> 
+e, per ’sta gloria, ghe basta la baldoria <br> 
+de ciall e disunur, scunfund i nòm...<br> 
+Sèm sensa culpa e squasi senza storia,<br> 
+l’è festa tùcc i dí, alegher, òmm!<br> 
+Slòja la cultüra, merda la vita,<br> 
+la veritâ cunsciada de busía,<br> 
+i macchin che ghe magna temp e gioia,<br> 
+prugrès nel feng ’me vèss ’na parusia<br> 
+e, al post de Diu, i sciuri e la sua boria...<br> 
+Inscí, nel fàss de p\'{u}lver, cusí sia!% <br> 
+
+<sub><it>Franco Loi</it></sub> 
+</div>
 
 ---
 
