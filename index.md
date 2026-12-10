@@ -10,6 +10,9 @@ intro: |
   
   Email: write first davide[dot]quadrellaro and then put [at]posteo[dot]it.
 
+
+---
+
 <div align="center"> 
 
 Urmai, al mund, dumâ prufessiunista, <br> 
@@ -28,6 +31,5 @@ Inscí, nel fàss de pùlver, cusí sia!  <br>
 <sub><i>Franco Loi</i></sub>
 </div>
 
----
 
 
