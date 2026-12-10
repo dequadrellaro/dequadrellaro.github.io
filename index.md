@@ -13,22 +13,23 @@ intro: |
 
 ---
 
-<div align="center"> 
+<div style="max-width: 45%; margin-left: auto; margin-right: 5%;">
 
-Urmai, al mund, dumâ prufessiunista, <br> 
-la maschera che nàss dal mör de l’òm, <br> 
-e, per ’sta gloria, ghe basta la baldoria <br> 
-de ciall e disunur, scunfund i nòm... <br> 
-Sèm sensa culpa e squasi senza storia, <br> 
-l’è festa tùcc i dí, alegher, òmm! <br> 
-Slòja la cultüra, merda la vita, <br> 
-la veritâ cunsciada de busía, <br> 
-i macchin che ghe magna temp e gioia, <br> 
-prugrès nel feng ’me vèss ’na parusia <br> 
-e, al post de Diu, i sciuri e la sua boria...<br> 
-Inscí, nel fàss de pùlver, cusí sia!  <br> 
+Urmai, al mund, dumâ prufessiunista, <br>
+la maschera che nàss dal mör de l'òm, <br>
+e, per 'sta gloria, ghe basta la baldoria <br>
+de ciall e disunur, scunfund i nòm... <br>
+Sèm sensa culpa e squasi senza storia, <br>
+l'è festa tùcc i dí, alegher, òmm! <br>
+Slòja la cultüra, merda la vita, <br>
+la veritâ cunsciada de busía, <br>
+i macchin che ghe magna temp e gioia, <br>
+prugrès nel feng 'me vèss 'na parusia <br>
+e, al post de Diu, i sciuri e la sua boria... <br>
+Inscí, nel fàss de pùlver, cusí sia! <br>
 
 <sub><i>Franco Loi</i></sub>
+
 </div>
 
 
