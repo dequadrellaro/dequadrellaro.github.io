@@ -13,7 +13,7 @@ intro: |
 
 ---
 
-<div style="max-width: 45%; margin-left: auto; margin-right: 5%;">
+<div style="max-width: 65%; margin-left: auto; margin-right: 5%;">
 
 Urmai, al mund, dumâ prufessiunista, <br>
 la maschera che nàss dal mör de l'òm, <br>
